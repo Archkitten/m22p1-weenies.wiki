@@ -10,8 +10,8 @@
 * Ethernet Cable or WiFi USB
 
 ### Step 1: Raspberry Pi Preparations
-[Getting Java, original guide didn't work, find out what you did before]
-[Getting Maven, was the process different?]
+> [Getting Java, original guide didn't work, find out what you did before]
+> [Getting Maven, was the process different?]
 
 ### Step 2: Project Folders
 [was it cd / or cd ~ ?]
