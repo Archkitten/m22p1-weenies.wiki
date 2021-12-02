@@ -26,18 +26,18 @@ Example: `git clone https://github.com/Archkitten/m22p1-weenies.git`
 ### Step 4: Creating a service file for the project
 `cd /etc/systemd/system`\
 `nano [repository name].service`\
-Paste in:
-`[Unit]`
-`Description=Java`
-`After=network.target`
-
-`[Service]`
-`User=ubuntu`
-`Restart=always`
-`ExecStart=java -jar /home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
-
-`[Install]`
-`WantedBy=multi-user.target`
+Copy Paste:
+[Unit]\
+Description=Java\
+After=network.target\
+\
+[Service]\
+User=ubuntu\
+Restart=always\
+ExecStart=java -jar /home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar\
+\
+[Install]\
+WantedBy=multi-user.target
 
 ## Updating Project
 
