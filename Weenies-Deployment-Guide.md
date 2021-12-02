@@ -30,17 +30,19 @@ Running the project manually (Optional, for fun): `mvn spring-boot:run`
 `cd /etc/systemd/system`\
 `nano [repository name].service`\
 Copy Paste:\
-**[Unit]**\
-**Description=Java**\
-**After=network.target**\
-\
-**[Service]**\
-**User=ubuntu**\
-**Restart=always**\
-**ExecStart=java -jar [file path of .jar file]**\
-\
-**[Install]**\
-**WantedBy=multi-user.target**\
+```
+[Unit]
+Description=Java
+After=network.target
+
+[Service]
+User=ubuntu
+Restart=always
+ExecStart=java -jar /home/ubuntu/nighthawk_csa/target/csa-0.0.1-SNAPSHOT.jar
+
+[Install]
+WantedBy=multi-user.target
+```
 Example of [file path of .jar file]: `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
 
 ## Updating Project
