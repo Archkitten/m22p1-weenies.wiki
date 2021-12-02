@@ -28,8 +28,8 @@ Running the project manually, this is optional and only for testing if the impor
 
 ### Step 4: Creating a service file for the project
 `cd /etc/systemd/system`\
-`sudo nano (repository name).service`\
-Type or copy-paste into (repository name).service:
+`sudo nano (service name, probably your repository name).service`\
+Type or copy-paste into (service name).service:
 ```
 [Unit]
 Description=Java
@@ -43,8 +43,15 @@ ExecStart=java -jar (file path of .jar file)
 [Install]
 WantedBy=multi-user.target
 ```
-Example of (system administrator): `pi`
+Example of (system administrator): `pi`\
 Example of (file path of .jar file): `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
+
+### Step 5: Enable service file
+`sudo systemctl start (service name)`\
+Checking to see if your service succeeded: `systemctl status (service name)`\
+If service failed: `systemctl daemon-reload` `sudo systemctl stop (service name)` Then fix the error and try again.\
+`sudo systemctl enable (service name)`
+
 
 ## Updating Project
 
