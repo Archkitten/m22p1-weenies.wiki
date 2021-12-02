@@ -10,6 +10,7 @@
 * Ethernet Cable or WiFi USB
 
 ### Step 1: Raspberry Pi Necessary Packages
+**Installing Java Development Kit and Maven**\
 `sudo apt install default-jdk`\
 `sudo apt install maven`
 
@@ -27,6 +28,7 @@ The file path will be used in Step 4.\
 Running the project manually, this is optional and only for testing if the import succeeded or not: `mvn spring-boot:run`
 
 ### Step 4: Creating a service file for the project
+**This is like making a script that runs the project for you, instead of manually running it each time.**\
 `cd /etc/systemd/system`\
 `sudo nano (service name, probably your repository name).service`\
 Type or copy-paste into (service name).service:
@@ -47,6 +49,7 @@ Example of (system administrator): `pi`\
 Example of (file path of .jar file): `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
 
 ### Step 5: Enable service file
+**systemctl enable will allow the service file to run upon startup, in case the Raspberry Pi ever goes down.**\
 `sudo systemctl start (service name)`\
 Checking to see if your service succeeded: `systemctl status (service name)`\
 If service failed: `systemctl daemon-reload` `sudo systemctl stop (service name)` Then fix the error and try again.\
