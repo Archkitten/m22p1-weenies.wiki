@@ -36,13 +36,14 @@ Description=Java
 After=network.target
 
 [Service]
-User=ubuntu
+User=(system administrator)
 Restart=always
 ExecStart=java -jar (file path of .jar file)
 
 [Install]
 WantedBy=multi-user.target
 ```
+Example of (system administrator): `pi`
 Example of (file path of .jar file): `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
 
 ## Updating Project
