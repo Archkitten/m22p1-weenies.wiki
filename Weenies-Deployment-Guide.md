@@ -84,7 +84,7 @@ If there are no errors, restart Nginx:\
 1. Map to port 8080
 
 ### Step 8: VNC
-**This has nothing to do with the project, but will allow you to remotely connect to your Raspberry Pi without needing an external monitor, keyboard, and mouse anymore.**
+**This has nothing to do with the project, but will allow you to remotely connect to your Raspberry Pi without needing an external monitor and keyboard in the future.**
 1. Start VNC Server on your Raspberry Pi
 1. Install VNC Viewer on whatever device you wish
 1. Create a VNC account, connect by using the account credentials of the Raspberry Pi
