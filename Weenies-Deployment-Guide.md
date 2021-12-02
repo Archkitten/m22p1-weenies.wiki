@@ -10,7 +10,9 @@
 * Ethernet Cable or WiFi USB
 
 ### Step 1: Raspberry Pi Necessary Packages
+Install Java Development Kit:\
 `sudo apt install default-jdk`\
+Install Maven:\
 `sudo apt install maven`
 
 ### Step 2: Import Project from GitHub
