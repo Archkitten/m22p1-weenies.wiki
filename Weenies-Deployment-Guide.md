@@ -29,7 +29,7 @@ Running the project manually (Optional, for fun): `mvn spring-boot:run`
 ### Step 4: Creating a service file for the project
 `cd /etc/systemd/system`\
 `nano [repository name].service`\
-Copy Paste:\
+Type or copy-paste into [repository name].service:
 ```
 [Unit]
 Description=Java
@@ -38,7 +38,7 @@ After=network.target
 [Service]
 User=ubuntu
 Restart=always
-ExecStart=java -jar /home/ubuntu/nighthawk_csa/target/csa-0.0.1-SNAPSHOT.jar
+ExecStart=java -jar [file path of .jar file]
 
 [Install]
 WantedBy=multi-user.target
