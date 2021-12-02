@@ -22,22 +22,26 @@ Example: `git clone https://github.com/Archkitten/m22p1-weenies.git`
 ### Step 3: Maven Build
 `cd [repository name]`\
 `mvn clean install`\
+This will create a .jar file, usually located in /[repository name]/target/[.jar file]\
+You will need this for later.\
+Running the project manually (Optional, for fun): `mvn spring-boot:run`
 
 ### Step 4: Creating a service file for the project
 `cd /etc/systemd/system`\
 `nano [repository name].service`\
-Copy Paste:
-[Unit]\
-Description=Java\
-After=network.target\
+Copy Paste:\
+**[Unit]**\
+**Description=Java**\
+**After=network.target**\
 \
-[Service]\
-User=ubuntu\
-Restart=always\
-ExecStart=java -jar /home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar\
+**[Service]**\
+**User=ubuntu**\
+**Restart=always**\
+**ExecStart=java -jar [file path of .jar file]**\
 \
-[Install]\
-WantedBy=multi-user.target
+**[Install]**\
+**WantedBy=multi-user.target**\
+Example of ExecStart= line: `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
 
 ## Updating Project
 
