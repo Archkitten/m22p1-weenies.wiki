@@ -26,4 +26,3 @@
 1. git pull
 1. mvn clean install
 1. mvn spring-boot:run
-1. #java -jar ~/dev/group_e/target/serving-web-content-0.0.1-SNAPSHOT.jar
