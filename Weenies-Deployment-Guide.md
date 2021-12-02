@@ -19,11 +19,25 @@
 Repository Link is gotten from **GitHub Main Page > Code > HTTPS > Copy to clipboard**\
 Example: `git clone https://github.com/Archkitten/m22p1-weenies.git`
 
-### Step 3: Creating a service file for the project
+### Step 3: Maven Build
+`cd [repository name]`\
+`mvn clean install`\
+
+### Step 4: Creating a service file for the project
 `cd /etc/systemd/system`\
-`vi [repository name].service`\
-Technically it doesn't NEED to be the repository name, you can name it whatever you want, but...\
-I mean it just makes sense to, right? What else would you name it?
+`nano [repository name].service`\
+Paste in:
+`[Unit]`
+`Description=Java`
+`After=network.target`
+
+`[Service]`
+`User=ubuntu`
+`Restart=always`
+`ExecStart=java -jar /home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
+
+`[Install]`
+`WantedBy=multi-user.target`
 
 ## Updating Project
 
