@@ -15,21 +15,21 @@
 
 ### Step 2: Import Project from GitHub
 `cd dev`\
-`git clone [repository link]`\
+`git clone (repository link)`\
 Repository Link is gotten from **GitHub Main Page > Code > HTTPS > Copy to clipboard**\
 Example: `git clone https://github.com/Archkitten/m22p1-weenies.git`
 
 ### Step 3: Maven Build
-`cd [repository name]`\
+`cd (repository name)`\
 `mvn clean install`\
-This will create a .jar file, usually located in **/<repository name>/target/[filename].jar**\
-You will need this for later.\
-Running the project manually (Optional, for fun): `mvn spring-boot:run`
+This will create a .jar file, usually located in **/(repository name)/target/(filename).jar**\
+The file path will be used in Step 4.\
+Running the project manually, this is optional and only for testing if the import succeeded or not: `mvn spring-boot:run`
 
 ### Step 4: Creating a service file for the project
 `cd /etc/systemd/system`\
-`nano [repository name].service`\
-Type or copy-paste into [repository name].service:
+`nano (repository name).service`\
+Type or copy-paste into (repository name).service:
 ```
 [Unit]
 Description=Java
@@ -38,12 +38,12 @@ After=network.target
 [Service]
 User=ubuntu
 Restart=always
-ExecStart=java -jar [file path of .jar file]
+ExecStart=java -jar (file path of .jar file)
 
 [Install]
 WantedBy=multi-user.target
 ```
-Example of [file path of .jar file]: `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
+Example of (file path of .jar file): `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
 
 ## Updating Project
 
