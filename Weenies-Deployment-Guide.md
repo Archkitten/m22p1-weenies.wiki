@@ -15,8 +15,13 @@
 
 ### Step 2: Import Project from GitHub
 1. cd dev
-1. git clone [repository link, gotten from Code > HTTPS > Example: https://github.com/Archkitten/m22p1-weenies.git]
+1. git clone [repository link, gotten from Code > HTTPS > Example: https://github.com/Archkitten/m22p1-weenies.git]\
 
+### Step 3: Creating a service file for the Project
+1. cd /etc/systemd/system
+`cd /etc/systemd/system
+create
+`
 
 ## Updating Project
 
