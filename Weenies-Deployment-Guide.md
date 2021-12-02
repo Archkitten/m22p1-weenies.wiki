@@ -55,7 +55,7 @@ Checking to see if your service succeeded: `systemctl status (service name)`\
 If service failed: `systemctl daemon-reload` `sudo systemctl stop (service name)` Then fix the error and try again.\
 `sudo systemctl enable (service name)`
 
-### Step 6: Nginx
+### Step 6: Nginx, Optional
 **Normally your service file uses tomcat to startup, but Nginx is more stable so...**\
 `cd /etc/nginx/sites-available`\
 `sudo nano (nginx file, probably same as service name)`\
@@ -77,11 +77,33 @@ Check to make sure file has no errors:\
 If there are no errors, restart Nginx:\
 `sudo systemctl restart nginx`
 
+### Step 7: Port Forwarding
+**The process is different for everyone depending on router type.**
+1. Enter Router IP address in search bar, then log in
+1. Go to port forwarding section
+1. Map to port 8080
+
 ## Updating Project
 
+### Manual Updating:
+`sudo systemctl disable (service name)`\
+`sudo systemctl stop (service name)`\
+`cd ~/dev/(repository name)`\
+`git pull`\
+`mvn clean install`\
+`sudo systemctl start (service name)`\
+`sudo systemctl enable (service name)`
+
 ### Script:
-#!/bin/bash\
-cd ~/dev/[name of repository]\
-git pull\
-mvn clean install\
-mvn spring-boot:run
+```
+#!/bin/bash
+sudo systemctl disable (service name)
+sudo systemctl stop (service name)
+cd ~/dev/(repository name)
+git pull
+mvn clean install
+sudo systemctl start (service name)
+sudo systemctl enable (service name)
+```
+Make script executable:\
+`sudo chmod +x (script filename).sh`
