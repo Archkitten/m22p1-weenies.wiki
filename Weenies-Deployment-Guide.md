@@ -28,7 +28,7 @@ Running the project manually, this is optional and only for testing if the impor
 
 ### Step 4: Creating a service file for the project
 `cd /etc/systemd/system`\
-`nano (repository name).service`\
+`sudo nano (repository name).service`\
 Type or copy-paste into (repository name).service:
 ```
 [Unit]
