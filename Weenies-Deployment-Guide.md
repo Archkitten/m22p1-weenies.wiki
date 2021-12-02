@@ -55,6 +55,27 @@ Checking to see if your service succeeded: `systemctl status (service name)`\
 If service failed: `systemctl daemon-reload` `sudo systemctl stop (service name)` Then fix the error and try again.\
 `sudo systemctl enable (service name)`
 
+### Step 6: Nginx
+**Normally your service file uses tomcat to startup, but Nginx is more stable so...**\
+`cd /etc/nginx/sites-available`\
+`sudo nano (nginx file, probably same as service name)`\
+Type or copy-paste into (nginx file):
+```
+server {
+    listen 80;
+    server_name csa.(repository name).cf;
+
+    location / {
+        proxy_pass http://localhost:8080;
+    }
+}
+```
+Example of (repository name): `weenies`\
+Check to make sure file has no errors:
+`sudo ln -s /etc/nginx/sites-available/nighthawk_csa /etc/nginx/sites-enabled`\
+`sudo nginx -t`\
+If there are no errors, restart Nginx:
+`sudo systemctl restart nginx`
 
 ## Updating Project
 
