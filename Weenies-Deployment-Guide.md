@@ -10,18 +10,15 @@
 * Ethernet Cable or WiFi USB
 
 ### Step 1: Raspberry Pi Necessary Packages
-1. sudo apt install default-jdk
-1. sudo apt install maven
+`sudo apt install default-jdk`
+`sudo apt install maven`
 
 ### Step 2: Import Project from GitHub
-1. cd dev
-1. git clone [repository link, gotten from Code > HTTPS > Example: https://github.com/Archkitten/m22p1-weenies.git]\
+`cd dev`
+`git clone [repository link, gotten from Code > HTTPS > Example: https://github.com/Archkitten/m22p1-weenies.git]`
 
 ### Step 3: Creating a service file for the Project
-1. cd /etc/systemd/system
-`cd /etc/systemd/system
-create
-`
+`cd /etc/systemd/system`
 
 ## Updating Project
 
