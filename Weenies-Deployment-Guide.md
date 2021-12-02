@@ -22,7 +22,7 @@ Example: `git clone https://github.com/Archkitten/m22p1-weenies.git`
 ### Step 3: Maven Build
 `cd [repository name]`\
 `mvn clean install`\
-This will create a .jar file, usually located in /[repository name]/target/[.jar file]\
+This will create a .jar file, usually located in **/[repository name]/target/[filename].jar**\
 You will need this for later.\
 Running the project manually (Optional, for fun): `mvn spring-boot:run`
 
