@@ -93,7 +93,7 @@ server {
 ```
 Example of (repository name): `weenies`\
 Check to make sure file has no errors:\
-`sudo ln -s /etc/nginx/sites-available/nighthawk_csa /etc/nginx/sites-enabled`\
+`sudo ln -s /etc/nginx/sites-available/(service name) /etc/nginx/sites-enabled`\
 `sudo nginx -t`\
 If there are no errors, restart Nginx:\
 `sudo systemctl restart nginx`
