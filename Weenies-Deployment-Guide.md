@@ -10,7 +10,8 @@
 * Ethernet Cable or WiFi USB
 
 ### Step 1: Raspberry Pi Preparations
-1. [Getting Java, original guide didn't work, find out what you did before]
+1. sudo apt install default-jdk
+(sudo apt install default-jre did not work)
 1. [Getting Maven, was the process different?]
 
 ### Step 2: Project Folders
