@@ -6,7 +6,7 @@
 Yes.\
 \
 **Any success stories?**\
-Site is deployed at [76.88.115.31:8080](76.88.115.31:8080).\
+Site is deployed at [76.88.115.31:8080](http://76.88.115.31:8080).\
 \
 **Do you understand need for deployment?**\
 Deployment allows others to access our project from across the web without needing to build it themselves.\
