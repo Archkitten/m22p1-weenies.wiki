@@ -41,7 +41,7 @@ Copy Paste:\
 \
 **[Install]**\
 **WantedBy=multi-user.target**\
-Example of ExecStart= line: `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
+Example of [file path of .jar file]: `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
 
 ## Updating Project
 
