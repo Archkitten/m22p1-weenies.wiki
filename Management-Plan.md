@@ -10,4 +10,15 @@ Design Manager- Rohan
 
 Technical Officer- Dhruv
 
-Each team member will follow their specific roles and assist each other when help is needed. Each member has their own specific tasks, but we are a team and will use that advantage by helping each other suceed.
+Each team member will follow their specific roles and assist each other when help is needed. Each member has their own specific tasks, but we are a team and will use that advantage by helping each other succeed.
+
+
+Monday - Sam
+
+Tuesday - Arch
+
+Wednesday - Rohan 
+
+Thursday - Dhruv
+
+Friday - Ryan 
