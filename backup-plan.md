@@ -11,3 +11,15 @@ Rohan - Design manager
 Arch - Deployment Admin
 
 Dhruv - Technical officer
+
+[BACKUP]
+
+Sam - Deployment Admin
+
+Ryan - Scrum master
+
+Rohan - Technical officer
+
+Arch - GIthub Admin
+
+Dhruv - Design manager
